@@ -1,0 +1,3802 @@
+[
+  {
+    "name": "Home",
+    "id": "home",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Search",
+    "id": "search",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Settings",
+    "id": "settings",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Menu",
+    "id": "menu",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Grid",
+    "id": "grid",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Heart",
+    "id": "heart",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Star",
+    "id": "star",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Bookmark",
+    "id": "bookmark",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Bell",
+    "id": "bell",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Check",
+    "id": "check",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Close",
+    "id": "close",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Plus",
+    "id": "plus",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Arrow right",
+    "id": "arrow-right",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Arrow left",
+    "id": "arrow-left",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Arrow up",
+    "id": "arrow-up",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Arrow down",
+    "id": "arrow-down",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Expand",
+    "id": "expand",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Refresh",
+    "id": "refresh",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "External link",
+    "id": "external-link",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Download",
+    "id": "download",
+    "category": "Interface",
+    "pro": false
+  },
+  {
+    "name": "Folder",
+    "id": "folder",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "File",
+    "id": "file",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Image",
+    "id": "image",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Camera",
+    "id": "camera",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Play",
+    "id": "play",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Music",
+    "id": "music",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Mic",
+    "id": "mic",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Headphones",
+    "id": "headphones",
+    "category": "Office",
+    "pro": false
+  },
+  {
+    "name": "Mail",
+    "id": "mail",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "Message",
+    "id": "message",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "Phone",
+    "id": "phone",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "User",
+    "id": "user",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "Users",
+    "id": "users",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "Send",
+    "id": "send",
+    "category": "Mobile",
+    "pro": false
+  },
+  {
+    "name": "Code",
+    "id": "code",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Terminal",
+    "id": "terminal",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Database",
+    "id": "database",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Cloud",
+    "id": "cloud",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Globe",
+    "id": "globe",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Shield",
+    "id": "shield",
+    "category": "Tools",
+    "pro": false
+  },
+  {
+    "name": "Sun",
+    "id": "sun",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Moon",
+    "id": "moon",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Clock",
+    "id": "clock",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Calendar",
+    "id": "calendar",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Map pin",
+    "id": "map-pin",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Coffee",
+    "id": "coffee",
+    "category": "Art",
+    "pro": false
+  },
+  {
+    "name": "Orbit",
+    "id": "orbit",
+    "category": "Art",
+    "pro": true
+  },
+  {
+    "name": "Prism",
+    "id": "prism",
+    "category": "Art",
+    "pro": true
+  },
+  {
+    "name": "Spark",
+    "id": "spark",
+    "category": "Art",
+    "pro": true
+  },
+  {
+    "name": "Layers",
+    "id": "layers",
+    "category": "Art",
+    "pro": true
+  },
+  {
+    "id": "kitchen-frying-pan",
+    "name": "Frying pan",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-saucepan",
+    "name": "Saucepan",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-stockpot",
+    "name": "Stockpot",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-wok",
+    "name": "Wok",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-dutch-oven",
+    "name": "Dutch oven",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-pressure-cooker",
+    "name": "Pressure cooker",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-kettle",
+    "name": "Kettle",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-teapot",
+    "name": "Teapot",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-cutting-board",
+    "name": "Cutting board",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-chef-knife",
+    "name": "Chef knife",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-cleaver",
+    "name": "Cleaver",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-whisk",
+    "name": "Whisk",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-spatula",
+    "name": "Spatula",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-ladle",
+    "name": "Ladle",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-tongs",
+    "name": "Tongs",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-rolling-pin",
+    "name": "Rolling pin",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-grater",
+    "name": "Grater",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-peeler",
+    "name": "Peeler",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-can-opener",
+    "name": "Can opener",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-bottle-opener",
+    "name": "Bottle opener",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-corkscrew",
+    "name": "Corkscrew",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-colander",
+    "name": "Colander",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-sieve",
+    "name": "Sieve",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-measuring-cup",
+    "name": "Measuring cup",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-measuring-spoon",
+    "name": "Measuring spoon",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-kitchen-scale",
+    "name": "Kitchen scale",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-oven",
+    "name": "Oven",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-microwave",
+    "name": "Microwave",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-refrigerator",
+    "name": "Refrigerator",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-toaster",
+    "name": "Toaster",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-rice-cooker",
+    "name": "Rice cooker",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-mixer",
+    "name": "Mixer",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-coffee-machine",
+    "name": "Coffee machine",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-dish-rack",
+    "name": "Dish rack",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-dishwasher",
+    "name": "Dishwasher",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-apron",
+    "name": "Apron",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-oven-mitt",
+    "name": "Oven mitt",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-plate",
+    "name": "Plate",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-bowl",
+    "name": "Bowl",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-fork",
+    "name": "Fork",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-chopsticks",
+    "name": "Chopsticks",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-spice-shaker",
+    "name": "Spice shaker",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-salt-mill",
+    "name": "Salt mill",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-food-container",
+    "name": "Food container",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-lunch-box",
+    "name": "Lunch box",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-ice-tray",
+    "name": "Ice tray",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-kitchen-timer",
+    "name": "Kitchen timer",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-pastry-brush",
+    "name": "Pastry brush",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-funnel",
+    "name": "Funnel",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "kitchen-mortar-and-pestle",
+    "name": "Mortar and pestle",
+    "category": "Kitchen",
+    "pro": false
+  },
+  {
+    "id": "apple-whole",
+    "name": "Apple Whole",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bacon",
+    "name": "Bacon",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "beer-mug-empty",
+    "name": "Beer Mug Empty",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "blender",
+    "name": "Blender",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bone",
+    "name": "Bone",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bottle-droplet",
+    "name": "Bottle Droplet",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bottle-water",
+    "name": "Bottle Water",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bowl-food",
+    "name": "Bowl Food",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bowl-rice",
+    "name": "Bowl Rice",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bread-slice",
+    "name": "Bread Slice",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "burger",
+    "name": "Burger",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cake-candles",
+    "name": "Cake Candles",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "candy-cane",
+    "name": "Candy Cane",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "champagne-glasses",
+    "name": "Champagne Glasses",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cheese",
+    "name": "Cheese",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cloud-meatball",
+    "name": "Cloud Meatball",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cookie",
+    "name": "Cookie",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cubes-stacked",
+    "name": "Cubes Stacked",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "drumstick-bite",
+    "name": "Drumstick Bite",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fish",
+    "name": "Fish",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fish-fins",
+    "name": "Fish Fins",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "flask",
+    "name": "Flask",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "glass-water",
+    "name": "Glass Water",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "glass-water-droplet",
+    "name": "Glass Water Droplet",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hotdog",
+    "name": "Hotdog",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ice-cream",
+    "name": "Ice Cream",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "jar",
+    "name": "Jar",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "jar-wheat",
+    "name": "Jar Wheat",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "martini-glass",
+    "name": "Martini Glass",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "martini-glass-citrus",
+    "name": "Martini Glass Citrus",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "martini-glass-empty",
+    "name": "Martini Glass Empty",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mug-hot",
+    "name": "Mug Hot",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mug-saucer",
+    "name": "Mug Saucer",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pepper-hot",
+    "name": "Pepper Hot",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pizza-slice",
+    "name": "Pizza Slice",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plate-wheat",
+    "name": "Plate Wheat",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "seedling",
+    "name": "Seedling",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "shrimp",
+    "name": "Shrimp",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "stroopwafel",
+    "name": "Stroopwafel",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wheat-awn",
+    "name": "Wheat Awn",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wheat-awn-circle-exclamation",
+    "name": "Wheat Awn Circle Exclamation",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "whiskey-glass",
+    "name": "Whiskey Glass",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wine-bottle",
+    "name": "Wine Bottle",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wine-glass",
+    "name": "Wine Glass",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wine-glass-empty",
+    "name": "Wine Glass Empty",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "leaf",
+    "name": "Leaf",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cookie-bite",
+    "name": "Cookie Bite",
+    "category": "Food",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "baby-carriage",
+    "name": "Baby Carriage",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bicycle",
+    "name": "Bicycle",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bus",
+    "name": "Bus",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bus-simple",
+    "name": "Bus Simple",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cable-car",
+    "name": "Cable Car",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car",
+    "name": "Car",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car-burst",
+    "name": "Car Burst",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car-rear",
+    "name": "Car Rear",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car-side",
+    "name": "Car Side",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car-tunnel",
+    "name": "Car Tunnel",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cart-shopping",
+    "name": "Cart Shopping",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ferry",
+    "name": "Ferry",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "helicopter",
+    "name": "Helicopter",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "horse",
+    "name": "Horse",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "jet-fighter",
+    "name": "Jet Fighter",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "jet-fighter-up",
+    "name": "Jet Fighter Up",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "motorcycle",
+    "name": "Motorcycle",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mound",
+    "name": "Mound",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "paper-plane",
+    "name": "Paper Plane",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plane",
+    "name": "Plane",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plane-slash",
+    "name": "Plane Slash",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plane-up",
+    "name": "Plane Up",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "road",
+    "name": "Road",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "road-barrier",
+    "name": "Road Barrier",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "road-spikes",
+    "name": "Road Spikes",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "rocket",
+    "name": "Rocket",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sailboat",
+    "name": "Sailboat",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ship",
+    "name": "Ship",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "shuttle-space",
+    "name": "Shuttle Space",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sleigh",
+    "name": "Sleigh",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "snowplow",
+    "name": "Snowplow",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "taxi",
+    "name": "Taxi",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tractor",
+    "name": "Tractor",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "train",
+    "name": "Train",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "train-subway",
+    "name": "Train Subway",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "train-tram",
+    "name": "Train Tram",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck",
+    "name": "Truck",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-arrow-right",
+    "name": "Truck Arrow Right",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-droplet",
+    "name": "Truck Droplet",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-field",
+    "name": "Truck Field",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-field-un",
+    "name": "Truck Field Un",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-front",
+    "name": "Truck Front",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-medical",
+    "name": "Truck Medical",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-monster",
+    "name": "Truck Monster",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-pickup",
+    "name": "Truck Pickup",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "truck-plane",
+    "name": "Truck Plane",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "van-shuttle",
+    "name": "Van Shuttle",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wheelchair",
+    "name": "Wheelchair",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wheelchair-move",
+    "name": "Wheelchair Move",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "car-battery",
+    "name": "Car Battery",
+    "category": "Vehicle",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mobile",
+    "name": "Mobile",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mobile-button",
+    "name": "Mobile Button",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mobile-retro",
+    "name": "Mobile Retro",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mobile-screen",
+    "name": "Mobile Screen",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "mobile-screen-button",
+    "name": "Mobile Screen Button",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tablet",
+    "name": "Tablet",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tablet-button",
+    "name": "Tablet Button",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tablet-screen-button",
+    "name": "Tablet Screen Button",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "battery-empty",
+    "name": "Battery Empty",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "battery-quarter",
+    "name": "Battery Quarter",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "battery-half",
+    "name": "Battery Half",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "battery-three-quarters",
+    "name": "Battery Three Quarters",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "battery-full",
+    "name": "Battery Full",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "signal",
+    "name": "Signal",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wifi",
+    "name": "Wifi",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sim-card",
+    "name": "Sim Card",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tower-cell",
+    "name": "Tower Cell",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "phone-flip",
+    "name": "Phone Flip",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "phone-slash",
+    "name": "Phone Slash",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "phone-volume",
+    "name": "Phone Volume",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "square-phone",
+    "name": "Square Phone",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "square-phone-flip",
+    "name": "Square Phone Flip",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "comment",
+    "name": "Comment",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "comment-dots",
+    "name": "Comment Dots",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "comment-sms",
+    "name": "Comment Sms",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "comments",
+    "name": "Comments",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "video",
+    "name": "Video",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "video-slash",
+    "name": "Video Slash",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "camera-retro",
+    "name": "Camera Retro",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "images",
+    "name": "Images",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "microphone",
+    "name": "Microphone",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "microphone-slash",
+    "name": "Microphone Slash",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "volume-high",
+    "name": "Volume High",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "volume-low",
+    "name": "Volume Low",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "volume-off",
+    "name": "Volume Off",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "volume-xmark",
+    "name": "Volume Xmark",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "headphones-simple",
+    "name": "Headphones Simple",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fingerprint",
+    "name": "Fingerprint",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "qrcode",
+    "name": "Qrcode",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "location-dot",
+    "name": "Location Dot",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "map-location-dot",
+    "name": "Map Location Dot",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plane-circle-check",
+    "name": "Plane Circle Check",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bell-slash",
+    "name": "Bell Slash",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "rotate",
+    "name": "Rotate",
+    "category": "Mobile",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-angry",
+    "name": "Face Angry",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-dizzy",
+    "name": "Face Dizzy",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-flushed",
+    "name": "Face Flushed",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-frown",
+    "name": "Face Frown",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-frown-open",
+    "name": "Face Frown Open",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grimace",
+    "name": "Face Grimace",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin",
+    "name": "Face Grin",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-beam",
+    "name": "Face Grin Beam",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-beam-sweat",
+    "name": "Face Grin Beam Sweat",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-hearts",
+    "name": "Face Grin Hearts",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-squint",
+    "name": "Face Grin Squint",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-squint-tears",
+    "name": "Face Grin Squint Tears",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-stars",
+    "name": "Face Grin Stars",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-tears",
+    "name": "Face Grin Tears",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-tongue",
+    "name": "Face Grin Tongue",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-tongue-squint",
+    "name": "Face Grin Tongue Squint",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-tongue-wink",
+    "name": "Face Grin Tongue Wink",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-wide",
+    "name": "Face Grin Wide",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-grin-wink",
+    "name": "Face Grin Wink",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-kiss",
+    "name": "Face Kiss",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-kiss-beam",
+    "name": "Face Kiss Beam",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-kiss-wink-heart",
+    "name": "Face Kiss Wink Heart",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-laugh",
+    "name": "Face Laugh",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-laugh-beam",
+    "name": "Face Laugh Beam",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-laugh-squint",
+    "name": "Face Laugh Squint",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-laugh-wink",
+    "name": "Face Laugh Wink",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-meh",
+    "name": "Face Meh",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-meh-blank",
+    "name": "Face Meh Blank",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-rolling-eyes",
+    "name": "Face Rolling Eyes",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-sad-cry",
+    "name": "Face Sad Cry",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-sad-tear",
+    "name": "Face Sad Tear",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-smile",
+    "name": "Face Smile",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-smile-beam",
+    "name": "Face Smile Beam",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-smile-wink",
+    "name": "Face Smile Wink",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-surprise",
+    "name": "Face Surprise",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "face-tired",
+    "name": "Face Tired",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "thumbs-up",
+    "name": "Thumbs Up",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "thumbs-down",
+    "name": "Thumbs Down",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-peace",
+    "name": "Hand Peace",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-point-up",
+    "name": "Hand Point Up",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-point-down",
+    "name": "Hand Point Down",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-point-left",
+    "name": "Hand Point Left",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-point-right",
+    "name": "Hand Point Right",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-spock",
+    "name": "Hand Spock",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hands-clapping",
+    "name": "Hands Clapping",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hand-holding-heart",
+    "name": "Hand Holding Heart",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "heart-crack",
+    "name": "Heart Crack",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "skull",
+    "name": "Skull",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "poo",
+    "name": "Poo",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ghost",
+    "name": "Ghost",
+    "category": "Emoji",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "atom",
+    "name": "Atom",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "award",
+    "name": "Award",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "book-open",
+    "name": "Book Open",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "book-open-reader",
+    "name": "Book Open Reader",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chalkboard",
+    "name": "Chalkboard",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chalkboard-user",
+    "name": "Chalkboard User",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "graduation-cap",
+    "name": "Graduation Cap",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "laptop-code",
+    "name": "Laptop Code",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "laptop-file",
+    "name": "Laptop File",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "masks-theater",
+    "name": "Masks Theater",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "microscope",
+    "name": "Microscope",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "person-chalkboard",
+    "name": "Person Chalkboard",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school",
+    "name": "School",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school-circle-check",
+    "name": "School Circle Check",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school-circle-exclamation",
+    "name": "School Circle Exclamation",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school-circle-xmark",
+    "name": "School Circle Xmark",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school-flag",
+    "name": "School Flag",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "school-lock",
+    "name": "School Lock",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "shapes",
+    "name": "Shapes",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "user-graduate",
+    "name": "User Graduate",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "calculator",
+    "name": "Calculator",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-minus",
+    "name": "Circle Minus",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-plus",
+    "name": "Circle Plus",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-xmark",
+    "name": "Circle Xmark",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "divide",
+    "name": "Divide",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "equals",
+    "name": "Equals",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "greater-than",
+    "name": "Greater Than",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "greater-than-equal",
+    "name": "Greater Than Equal",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "infinity",
+    "name": "Infinity",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "less-than",
+    "name": "Less Than",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "less-than-equal",
+    "name": "Less Than Equal",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "minus",
+    "name": "Minus",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "not-equal",
+    "name": "Not Equal",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "percent",
+    "name": "Percent",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plus-minus",
+    "name": "Plus Minus",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "square-minus",
+    "name": "Square Minus",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "square-root-variable",
+    "name": "Square Root Variable",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "square-xmark",
+    "name": "Square Xmark",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "subscript",
+    "name": "Subscript",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "superscript",
+    "name": "Superscript",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wave-square",
+    "name": "Wave Square",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "xmark",
+    "name": "Xmark",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "biohazard",
+    "name": "Biohazard",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "brain",
+    "name": "Brain",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "capsules",
+    "name": "Capsules",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-radiation",
+    "name": "Circle Radiation",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "clipboard-check",
+    "name": "Clipboard Check",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "disease",
+    "name": "Disease",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "dna",
+    "name": "Dna",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "eye-dropper",
+    "name": "Eye Dropper",
+    "category": "Education",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "address-book",
+    "name": "Address Book",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "address-card",
+    "name": "Address Card",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "arrows-spin",
+    "name": "Arrows Spin",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "arrows-to-dot",
+    "name": "Arrows To Dot",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "arrows-to-eye",
+    "name": "Arrows To Eye",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bars-progress",
+    "name": "Bars Progress",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bars-staggered",
+    "name": "Bars Staggered",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "book",
+    "name": "Book",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "box-archive",
+    "name": "Box Archive",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "boxes-packing",
+    "name": "Boxes Packing",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "briefcase",
+    "name": "Briefcase",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "building",
+    "name": "Building",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bullhorn",
+    "name": "Bullhorn",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bullseye",
+    "name": "Bullseye",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "business-time",
+    "name": "Business Time",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "calendar-days",
+    "name": "Calendar Days",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "certificate",
+    "name": "Certificate",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chart-line",
+    "name": "Chart Line",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chart-pie",
+    "name": "Chart Pie",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chart-simple",
+    "name": "Chart Simple",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "city",
+    "name": "City",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "clipboard",
+    "name": "Clipboard",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "clipboard-question",
+    "name": "Clipboard Question",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "compass",
+    "name": "Compass",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "copy",
+    "name": "Copy",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "copyright",
+    "name": "Copyright",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "envelope",
+    "name": "Envelope",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "envelope-circle-check",
+    "name": "Envelope Circle Check",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "envelope-open",
+    "name": "Envelope Open",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "eraser",
+    "name": "Eraser",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fax",
+    "name": "Fax",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "file-circle-plus",
+    "name": "File Circle Plus",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "file-lines",
+    "name": "File Lines",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "floppy-disk",
+    "name": "Floppy Disk",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "folder-minus",
+    "name": "Folder Minus",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "folder-open",
+    "name": "Folder Open",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "folder-plus",
+    "name": "Folder Plus",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "folder-tree",
+    "name": "Folder Tree",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "glasses",
+    "name": "Glasses",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "highlighter",
+    "name": "Highlighter",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "house-laptop",
+    "name": "House Laptop",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "industry",
+    "name": "Industry",
+    "category": "Office",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "arrow-up-from-ground-water",
+    "name": "Arrow Up From Ground Water",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bore-hole",
+    "name": "Bore Hole",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "brush",
+    "name": "Brush",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bucket",
+    "name": "Bucket",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "compass-drafting",
+    "name": "Compass Drafting",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "dumpster",
+    "name": "Dumpster",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "dumpster-fire",
+    "name": "Dumpster Fire",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "hammer",
+    "name": "Hammer",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "helmet-safety",
+    "name": "Helmet Safety",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "paint-roller",
+    "name": "Paint Roller",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen-ruler",
+    "name": "Pen Ruler",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pencil",
+    "name": "Pencil",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "person-digging",
+    "name": "Person Digging",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ruler",
+    "name": "Ruler",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ruler-combined",
+    "name": "Ruler Combined",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ruler-horizontal",
+    "name": "Ruler Horizontal",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ruler-vertical",
+    "name": "Ruler Vertical",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "screwdriver",
+    "name": "Screwdriver",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "screwdriver-wrench",
+    "name": "Screwdriver Wrench",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sheet-plastic",
+    "name": "Sheet Plastic",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tarp",
+    "name": "Tarp",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tarp-droplet",
+    "name": "Tarp Droplet",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "toilet-portable",
+    "name": "Toilet Portable",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "toilets-portable",
+    "name": "Toilets Portable",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "toolbox",
+    "name": "Toolbox",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "trowel",
+    "name": "Trowel",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "trowel-bricks",
+    "name": "Trowel Bricks",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wrench",
+    "name": "Wrench",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "gears",
+    "name": "Gears",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "gear",
+    "name": "Gear",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "magnet",
+    "name": "Magnet",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "key",
+    "name": "Key",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "lock",
+    "name": "Lock",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bolt",
+    "name": "Bolt",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "plug",
+    "name": "Plug",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "scissors",
+    "name": "Scissors",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "tape",
+    "name": "Tape",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fire-extinguisher",
+    "name": "Fire Extinguisher",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "lightbulb",
+    "name": "Lightbulb",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "link",
+    "name": "Link",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "anchor",
+    "name": "Anchor",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "weight-hanging",
+    "name": "Weight Hanging",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "scale-balanced",
+    "name": "Scale Balanced",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "oil-can",
+    "name": "Oil Can",
+    "category": "Tools",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "house",
+    "name": "House",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "magnifying-glass",
+    "name": "Magnifying Glass",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bars",
+    "name": "Bars",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "table-cells",
+    "name": "Table Cells",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-user",
+    "name": "Circle User",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-info",
+    "name": "Circle Info",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-question",
+    "name": "Circle Question",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-check",
+    "name": "Circle Check",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ellipsis",
+    "name": "Ellipsis",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "ellipsis-vertical",
+    "name": "Ellipsis Vertical",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "arrows-rotate",
+    "name": "Arrows Rotate",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "rotate-left",
+    "name": "Rotate Left",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "rotate-right",
+    "name": "Rotate Right",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chevron-up",
+    "name": "Chevron Up",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chevron-down",
+    "name": "Chevron Down",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chevron-left",
+    "name": "Chevron Left",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "chevron-right",
+    "name": "Chevron Right",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "angles-left",
+    "name": "Angles Left",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "angles-right",
+    "name": "Angles Right",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "compress",
+    "name": "Compress",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "eye",
+    "name": "Eye",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "eye-slash",
+    "name": "Eye Slash",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "lock-open",
+    "name": "Lock Open",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "toggle-on",
+    "name": "Toggle On",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "toggle-off",
+    "name": "Toggle Off",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sliders",
+    "name": "Sliders",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "filter",
+    "name": "Filter",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sort",
+    "name": "Sort",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sort-up",
+    "name": "Sort Up",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "sort-down",
+    "name": "Sort Down",
+    "category": "Interface",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bezier-curve",
+    "name": "Bezier Curve",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-half-stroke",
+    "name": "Circle Half Stroke",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "circle-nodes",
+    "name": "Circle Nodes",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "clone",
+    "name": "Clone",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "crop",
+    "name": "Crop",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "crop-simple",
+    "name": "Crop Simple",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "crosshairs",
+    "name": "Crosshairs",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cube",
+    "name": "Cube",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "cubes",
+    "name": "Cubes",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "draw-polygon",
+    "name": "Draw Polygon",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "droplet",
+    "name": "Droplet",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "droplet-slash",
+    "name": "Droplet Slash",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fill",
+    "name": "Fill",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "fill-drip",
+    "name": "Fill Drip",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "font-awesome",
+    "name": "Font Awesome",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "icons",
+    "name": "Icons",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "layer-group",
+    "name": "Layer Group",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "lines-leaning",
+    "name": "Lines Leaning",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "marker",
+    "name": "Marker",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "object-group",
+    "name": "Object Group",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "object-ungroup",
+    "name": "Object Ungroup",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "paintbrush",
+    "name": "Paintbrush",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "palette",
+    "name": "Palette",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "paste",
+    "name": "Paste",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen",
+    "name": "Pen",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen-clip",
+    "name": "Pen Clip",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen-fancy",
+    "name": "Pen Fancy",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen-nib",
+    "name": "Pen Nib",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "pen-to-square",
+    "name": "Pen To Square",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "splotch",
+    "name": "Splotch",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "spray-can",
+    "name": "Spray Can",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "stamp",
+    "name": "Stamp",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "stapler",
+    "name": "Stapler",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "swatchbook",
+    "name": "Swatchbook",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "vector-square",
+    "name": "Vector Square",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wand-magic",
+    "name": "Wand Magic",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "wand-magic-sparkles",
+    "name": "Wand Magic Sparkles",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "web-awesome",
+    "name": "Web Awesome",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "bolt-lightning",
+    "name": "Bolt Lightning",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  },
+  {
+    "id": "camera-rotate",
+    "name": "Camera Rotate",
+    "category": "Art",
+    "pro": false,
+    "glyph": true,
+    "source": "Font Awesome Free"
+  }
+]
